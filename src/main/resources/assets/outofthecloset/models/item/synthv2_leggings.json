@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "outofthecloset:item/armors/synthv2_leggings"
+  }
+}

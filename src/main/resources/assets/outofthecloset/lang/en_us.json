@@ -1,0 +1,88 @@
+{
+  "tooltip.outofthecloset.shift": "Press §eShift§r for more",
+
+  "item.outofthecloset.calamity_fables.description": "A Calamity Fables reference.",
+  "item.outofthecloset.calamity.description": "A Calamity mod reference.",
+  "item.outofthecloset.jojo.description": "A Jojo's Bizarre Adventure Reference.",
+  "item.outofthecloset.fnaf.description": "A Five Nights at Freddy's Reference.",
+  "item.outofthecloset.honkai_star_rail.description": "A Honkai Star Rail Reference.",
+  "item.outofthecloset.frieren.description": "This is a 'Frieren: Beyond Journey's End' reference.",
+  "item.outofthecloset.miku.description": "This is a reference to Hatsune Miku.",
+  "item.outofthecloset.teto.description": "This is a reference to Kasane Teto.",
+  "item.outofthecloset.neru.description": "A reference to Neru Akita.",
+
+
+  "item.outofthecloset.spool_empty": "Empty Spool",
+  "item.outofthecloset.spool_war_flaming_lance": "Warflaming Lance Spool",
+  "item.outofthecloset.spool_dawnmaker": "Dawnmaker Spool",
+  "item.outofthecloset.spool_frieren": "Frieren Spool",
+  "item.outofthecloset.spool_giorno_giovanna": "Giorno Giovanna Spool",
+  "item.outofthecloset.spool_freddy_fazbear": "Freddy Fazbear Spool",
+  "item.outofthecloset.spool_fredbear": "Fredbear Spool",
+  "item.outofthecloset.spool_herta_puppet": "Herta Puppet Spool",
+  "item.outofthecloset.spool_project_sekai": "Miku Spool (Project Sekai)",
+  "item.outofthecloset.spool_rotten_girl": "Miku Spool (Rotten Girl)",
+  "item.outofthecloset.spool_neru": "Neru Spool",
+  "item.outofthecloset.spool_synthv2": "Teto Spool (Synth V2)",
+  "item.outofthecloset.spool_utau": "Teto Spool (UTAU)",
+  "item.outofthecloset.spool_supreme_calamitas": "Supreme Calamitas Spool",
+  "item.outofthecloset.spool_": " Spool",
+
+  "item.outofthecloset.war_flaming_lance": "War-Flaming Lance",
+  "item.outofthecloset.dawnmaker": "Dawnmaker",
+
+  "item.outofthecloset.supreme_calamitas_helmet": "Calamitas's Hair",
+  "item.outofthecloset.supreme_calamitas_chestplate": "Calamitas's Cloak",
+  "item.outofthecloset.supreme_calamitas_leggings": "Calamitas's Leggings",
+  "item.outofthecloset.supreme_calamitas_boots": "Calamitas's Boots",
+
+  "item.outofthecloset.project_sekai_helmet": "Miku's Hair",
+  "item.outofthecloset.project_sekai_chestplate": "Miku's Uniform",
+  "item.outofthecloset.project_sekai_leggings": "Miku's Leggings",
+  "item.outofthecloset.project_sekai_boots": "Miku's Boots",
+
+  "item.outofthecloset.rotten_girl_helmet": "''Miku's'' Hair",
+  "item.outofthecloset.rotten_girl_chestplate": "''Miku's'' Uniform",
+  "item.outofthecloset.rotten_girl_leggings": "''Miku's'' Leggings",
+  "item.outofthecloset.rotten_girl_boots": "''Miku's'' Boots",
+
+  "item.outofthecloset.synthv2_helmet": "Teto's Hair",
+  "item.outofthecloset.synthv2_chestplate": "Teto's Uniform",
+  "item.outofthecloset.synthv2_leggings": "Teto's Leggings",
+  "item.outofthecloset.synthv2_boots": "Teto's Boots",
+
+
+  "item.outofthecloset.utau_helmet": "Teto's Hair",
+  "item.outofthecloset.utau_chestplate": "Teto's Uniform",
+  "item.outofthecloset.utau_leggings": "Teto's Leggings",
+  "item.outofthecloset.utau_boots": "Teto's Boots",
+
+  "item.outofthecloset.herta_puppet_helmet": "Herta's Puppet's Hair",
+  "item.outofthecloset.herta_puppet_chestplate": "Herta's Puppet's Dress",
+  "item.outofthecloset.herta_puppet_leggings": "Herta's Puppet's Pants",
+  "item.outofthecloset.herta_puppet_boots": "Herta's Puppet's Boots",
+
+  "item.outofthecloset.neru_helmet": "Neru's Hair",
+  "item.outofthecloset.neru_chestplate": "Neru's Dress",
+  "item.outofthecloset.neru_leggings": "Neru's Leggings",
+  "item.outofthecloset.neru_boots": "Neru's Boots",
+
+  "item.outofthecloset.giorno_giovanna_helmet": "Giorno Giovanna's Hair",
+  "item.outofthecloset.giorno_giovanna_chestplate": "Giorno Giovanna's Jacket",
+  "item.outofthecloset.giorno_giovanna_leggings": "Giorno Giovanna's Leggings",
+  "item.outofthecloset.giorno_giovanna_boots": "Giorno Giovanna's Boots",
+
+  "item.outofthecloset.fredbear_helmet": "Fredbear Head",
+  "item.outofthecloset.fredbear_chestplate": "Fredbear Body",
+  "item.outofthecloset.fredbear_leggings": "Fredbear Legs",
+  "item.outofthecloset.fredbear_boots": "Fredbear Feet",
+
+  "item.outofthecloset.freddy_fazbear_helmet": "Freddy Fazbear Head",
+  "item.outofthecloset.freddy_fazbear_chestplate": "Freddy Fazbear Body",
+  "item.outofthecloset.freddy_fazbear_leggings": "Freddy Fazbear Legs",
+  "item.outofthecloset.freddy_fazbear_boots": "Freddy Fazbear Feet",
+
+
+
+  "creativetab.outofthecloset.outofthecloset_cosmetics": "Cosmetics"
+}

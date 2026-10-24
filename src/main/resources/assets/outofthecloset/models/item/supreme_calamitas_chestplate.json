@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "outofthecloset:item/armors/supreme_calamitas_chestplate"
+  }
+}
