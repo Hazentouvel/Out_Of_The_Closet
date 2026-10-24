@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": [],
+  "base": {
+    "item": "minecraft:leather_chestplate"
+  },
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:utau_chestplate"
+  },
+  "template": {
+    "item": "outofthecloset:spool_utau"
+  }
+}

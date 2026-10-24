@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": [],
+  "base": {
+    "item": "minecraft:leather_boots"
+  },
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:freddy_fazbear_boots"
+  },
+  "template": {
+    "item": "outofthecloset:spool_freddy_fazbear"
+  }
+}

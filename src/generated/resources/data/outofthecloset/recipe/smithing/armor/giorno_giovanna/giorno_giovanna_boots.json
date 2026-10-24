@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": [],
+  "base": {
+    "item": "minecraft:leather_boots"
+  },
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:giorno_giovanna_boots"
+  },
+  "template": {
+    "item": "outofthecloset:spool_giorno_giovanna"
+  }
+}

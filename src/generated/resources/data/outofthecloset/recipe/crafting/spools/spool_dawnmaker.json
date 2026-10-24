@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "outofthecloset:spool_empty"
+    }
+  },
+  "pattern": [
+    "   ",
+    "GSG",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:spool_dawnmaker"
+  }
+}

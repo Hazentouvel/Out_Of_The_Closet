@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "P": {
+      "item": "minecraft:blaze_powder"
+    },
+    "R": {
+      "item": "minecraft:red_dye"
+    },
+    "S": {
+      "item": "outofthecloset:spool_empty"
+    }
+  },
+  "pattern": [
+    "B B",
+    "RSR",
+    "GPG"
+  ],
+  "result": {
+    "count": 4,
+    "id": "outofthecloset:spool_supreme_calamitas"
+  }
+}

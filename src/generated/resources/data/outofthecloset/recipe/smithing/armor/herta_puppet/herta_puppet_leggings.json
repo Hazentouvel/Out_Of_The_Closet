@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": [],
+  "base": {
+    "item": "minecraft:leather_leggings"
+  },
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:herta_puppet_leggings"
+  },
+  "template": {
+    "item": "outofthecloset:spool_herta_puppet"
+  }
+}

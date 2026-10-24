@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "outofthecloset:spool_empty"
+    },
+    "W": {
+      "item": "minecraft:white_dye"
+    }
+  },
+  "pattern": [
+    " G ",
+    "WSW",
+    " G "
+  ],
+  "result": {
+    "count": 4,
+    "id": "outofthecloset:spool_frieren"
+  }
+}

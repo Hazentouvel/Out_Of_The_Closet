@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "minecraft:cyan_dye"
+    },
+    "S": {
+      "item": "outofthecloset:spool_empty"
+    }
+  },
+  "pattern": [
+    "   ",
+    "CSC",
+    "C C"
+  ],
+  "result": {
+    "count": 4,
+    "id": "outofthecloset:spool_project_sekai"
+  }
+}

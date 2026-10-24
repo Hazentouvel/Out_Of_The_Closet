@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": [],
+  "base": {
+    "item": "minecraft:iron_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:dawnmaker"
+  },
+  "template": {
+    "item": "outofthecloset:spool_dawnmaker"
+  }
+}

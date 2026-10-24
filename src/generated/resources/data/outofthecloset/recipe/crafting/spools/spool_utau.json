@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": {
+      "item": "minecraft:red_dye"
+    },
+    "S": {
+      "item": "outofthecloset:spool_empty"
+    }
+  },
+  "pattern": [
+    "   ",
+    "RSR",
+    "   "
+  ],
+  "result": {
+    "count": 4,
+    "id": "outofthecloset:spool_utau"
+  }
+}

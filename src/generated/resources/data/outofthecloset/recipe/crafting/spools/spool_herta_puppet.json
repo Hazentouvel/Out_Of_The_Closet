@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:ice"
+    },
+    "S": {
+      "item": "outofthecloset:spool_empty"
+    }
+  },
+  "pattern": [
+    "   ",
+    "ISI",
+    "   "
+  ],
+  "result": {
+    "count": 4,
+    "id": "outofthecloset:spool_herta_puppet"
+  }
+}

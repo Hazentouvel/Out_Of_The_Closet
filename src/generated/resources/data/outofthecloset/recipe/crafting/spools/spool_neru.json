@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "outofthecloset:spool_project_sekai"
+    },
+    "Y": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "pattern": [
+    "   ",
+    " SY",
+    "  Y"
+  ],
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:spool_neru"
+  }
+}

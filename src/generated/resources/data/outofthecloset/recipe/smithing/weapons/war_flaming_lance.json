@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": [],
+  "base": {
+    "item": "minecraft:iron_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "outofthecloset:war_flaming_lance"
+  },
+  "template": {
+    "item": "outofthecloset:spool_war_flaming_lance"
+  }
+}
